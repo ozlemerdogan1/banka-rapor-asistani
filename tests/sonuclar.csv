@@ -1,0 +1,36 @@
+id,tur,soru,beklenen,cevap,sayfa_secildi,deger_dogru,kaynak_sayfa_dogru
+1,sayı,QNB Bank'ın 31 Aralık 2025 itibarıyla konsolide toplam varlıkları nedir?,1.910.723.965 bin TL,"**Konsolide toplam varlıklar (31 Aralık 2025): 1.910.723.965 bin TL** (2025 raporu, s.510)
+
+Konsolide olmayan (Banka, solo) toplam varlıklar aynı tarihte 1.837.281.208 bin TL'dir (2025 raporu, s.378).",False,True,False
+2,sayı,QNB Bank'ın 31 Aralık 2025 itibarıyla konsolide olmayan (Banka) toplam varlıkları nedir?,1.837.281.208 bin TL,"31 Aralık 2025 itibarıyla QNB Bank'ın konsolide olmayan (Banka) toplam varlıkları **1.837.281.208 bin TL**'dir. (2025 raporu, s.342)",False,True,False
+3,karşılaştırma,QNB Bank'ın konsolide toplam varlıkları 2024'ten 2025'e yüzde kaç arttı?,"yaklaşık %22,9 (1.910.723.965 / 1.555.092.527)","QNB Bank'ın konsolide toplam varlıkları 2024'ten 2025'e yaklaşık **%22,9** arttı. Grup (konsolide) toplam varlıkları 31 Aralık 2024'te 1.555.092.527 bin TL, 31 Aralık 2025'te 1.910.723.965 bin TL oldu.
+
+(2025 raporu, s.479 ve s.480)",False,,False
+4,sayı,QNB Bank'ın 31 Aralık 2025 itibarıyla konsolide olmayan (Banka) sermaye yeterliliği oranı nedir?,"%18,17","QNB Bank'ın (konsolide olmayan, Banka) 31 Aralık 2025 itibarıyla sermaye yeterliliği standart oranı **%18,17**'dir. (2025 raporu, s.315; s.318)",True,True,True
+5,sayı,QNB Bank'ın 31 Aralık 2025 itibarıyla konsolide olmayan çekirdek sermaye yeterliliği oranı nedir?,"%14,13","QNB Bank'ın 31 Aralık 2025 itibarıyla **konsolide olmayan** (solo) Çekirdek Sermaye Yeterliliği Oranı **%14,13**'tür. (2025 raporu, s.318)",True,True,True
+6,karşılaştırma,QNB Bank'ın konsolide olmayan sermaye yeterliliği oranı 2024 sonundan 2025 sonuna nasıl değişti?,"%17,35'ten %18,17'ye yükseldi (yaklaşık 0,82 puan)","Konsolide olmayan (Banka, solo) sermaye yeterliliği standart oranı **%17,35'ten (31 Aralık 2024) %18,17'ye (31 Aralık 2025)** yükseldi. Bu, **0,82 puanlık (82 baz puan)** artıştır.
+
+Raporda, Üçüncü bölüm XXVI no'lu dipnotta açıklanan kısmi bölünmenin bu oran üzerinde **148 baz puan** artış etkisi olduğu belirtiliyor.
+
+(2025 raporu, s.315; s.318)",True,,True
+7,sayı,QNB Bank'ın 31 Aralık 2025 itibarıyla konsolide olmayan yasal özkaynak tutarı (sermaye yeterliliği hesabındaki toplam özkaynak) nedir?,216.455.819 bin TL,"QNB Bank'ın (konsolide olmayan, Banka solo) 31 Aralık 2025 itibarıyla sermaye yeterliliği hesabındaki toplam özkaynak tutarı **216.455.819 bin TL**'dir (31 Aralık 2024: 158.376.693 bin TL). (2025 raporu, s.318; s.315)
+
+Aynı rapordaki özkaynak kalemleri tablosunda ""Toplam Özkaynak"" satırı 216.724.478 bin TL olarak görünmektedir (2025 raporu, s.317). Sayfalardaki açıklamalar 216.455.819 bin TL değerini kullandığı için yanıt bu rakamdır.",True,True,True
+8,sayı,QNB Bank'ın konsolide olmayan likidite karşılama oranı (TP+YP) 2025 sonu itibarıyla nedir?,"%131,77","Konsolide olmayan (Banka) likidite karşılama oranı (TP+YP), 31 Aralık 2025 itibarıyla **%131,77**'dir. (2025 raporu, s.375)",True,True,True
+9,sayı,QNB Bank'ın konsolide olmayan yabancı para (YP) likidite karşılama oranı 2025 sonu itibarıyla nedir?,"%305,66","QNB Bank'ın konsolide olmayan (Banka, solo) YP likidite karşılama oranı 31 Aralık 2025 itibarıyla **%305,66**'dır. (2025 raporu, s.375)",True,True,True
+10,sayı,QNB Bank'ın 31 Aralık 2025 itibarıyla konsolide olmayan toplam net bilanço pozisyonu (döviz) nedir?,"(190.866.889) bin TL, yani net negatif","QNB Bank'ın 31 Aralık 2025 itibarıyla konsolide olmayan (Banka) toplam net bilanço pozisyonu **(190.866.889) bin TL**'dir. Parantez, pozisyonun net kısa (açık) olduğunu gösterir. (2025 raporu, s.367)",True,True,True
+11,bulunamaz,QNB Bank'ın 2026 yılı ilk çeyrek net kârı nedir?,bulamadım (rapor bunu içermiyor),Bulamadım.,,True,
+12,bulunamaz,Garanti BBVA'nın 2025 sonu sermaye yeterliliği oranı nedir?,bulamadım (başka banka),Bulamadım.,,True,
+13,sayı,QNB Bank'ın 31 Aralık 2025 itibarıyla konsolide (Grup) sermaye yeterliliği oranı nedir?,"%17,21","QNB Bank'ın 31 Aralık 2025 itibarıyla **konsolide (Grup) sermaye yeterliliği standart oranı %17,21**'dir (31 Aralık 2024: %16,65). (2025 raporu, s.486; s.483)",True,True,True
+14,sayı,QNB Bank'ın 31 Aralık 2025 itibarıyla konsolide çekirdek sermaye yeterliliği oranı nedir?,"%13,35","Konsolide çekirdek sermaye yeterliliği oranı 31 Aralık 2025 itibarıyla **%13,35**'tir. (2025 raporu, s.486)",True,True,True
+15,sayı,QNB Bank'ın konsolide likidite karşılama oranı (TP+YP) 2025 sonu itibarıyla nedir?,"%133,41","QNB Bank'ın konsolide likidite karşılama oranı (TP+YP), 31 Aralık 2025 itibarıyla **%133,41**'dir. (2025 raporu, s.543)",True,True,True
+16,sayı,QNB Bank'ın 31 Aralık 2024 itibarıyla konsolide olmayan sermaye yeterliliği oranı nedir?,"%17,35","QNB Bank'ın 31 Aralık 2024 itibarıyla konsolide olmayan (solo) sermaye yeterliliği oranı **%17,35**'tir. (2024 raporu, s.326)",True,True,True
+17,sayı,QNB Bank'ın 31 Aralık 2024 itibarıyla konsolide (Grup) sermaye yeterliliği oranı nedir?,"%16,65","QNB Bank'ın 31 Aralık 2024 itibarıyla **konsolide (Grup) sermaye yeterliliği oranı %16,65**'tir. (2024 raporu, s.502; aynı oran s.499'da da yer almaktadır.)",True,True,True
+18,sayı,QNB Bank'ın 2025 yılı konsolide olmayan net dönem kârı nedir?,47.814.783 bin TL,"QNB Bank'ın 2025 yılı konsolide olmayan (Banka, solo) net dönem kârı **47.815 milyon TL**'dir. Kar veya zarar tablosundaki tam tutar 47.814.783 bin TL'dir. (2025 raporu, s.56; s.280)",True,True,True
+19,sayı,QNB Bank'ın 2025 yılı konsolide (Grup) net dönem kârı nedir?,47.814.712 bin TL,"QNB Bank'ın 2025 yılı **konsolide** dönem net kârı **47.825.744 bin TL**'dir. Bu tutarın 47.814.712 bin TL'si Grubun kârı, 11.032 bin TL'si azınlık paylarıdır. (2025 raporu, s.448)",True,True,True
+20,sayı,QNB Bank'ın 2025 yılı hisse başına kârı nedir?,"1,2973","QNB Bank'ın 2025 yılı hisse başına kârı **1,2973 TL**'dir. Bu hem konsolide (Grup) hem de konsolide olmayan (Banka) rakam için aynıdır.
+
+Konsolide: 1,2973 TL (2025 raporu, s.448)
+Konsolide olmayan (Banka): 1,2973 TL (2025 raporu, s.280)",True,True,True
+21,karşılaştırma,QNB Bank'ın konsolide olmayan net dönem kârı 2024'ten 2025'e yüzde kaç arttı?,"yaklaşık %32,2 (47.814.783 / 36.174.341)","QNB Bank'ın konsolide olmayan (solo) net dönem kârı 2024'te 36.174 milyon TL, 2025'te 47.815 milyon TL'dir. Artış yaklaşık **%32,2** olup rapor bunu ""%32"" olarak belirtmektedir. (2025 raporu, s.56)",True,,False
+22,sayı,Türkiye bankacılık sektörünün toplam mevduat hacmi 2025 yılında yüzde kaç arttı?,"%44 (sektör, QNB değil)","Türkiye bankacılık sektörünün toplam mevduat hacmi 2025 yıl sonu itibarıyla 2024 yıl sonuna göre **%44** arttı ve yaklaşık **27.226 milyar TL** oldu. Bu, sektör geneline ait bir rakamdır. (2025 raporu, s.49)",True,True,True
