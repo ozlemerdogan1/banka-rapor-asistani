@@ -1,0 +1,23 @@
+id,soru,tur,rapor_yili,beklenen_cevap,basili_sayfa,not
+1,QNB Bank'ın 31 Aralık 2025 itibarıyla konsolide toplam varlıkları nedir?,sayı,2025,1.910.723.965 bin TL,444,Konsolide (Grup) bilanço
+2,QNB Bank'ın 31 Aralık 2025 itibarıyla konsolide olmayan (Banka) toplam varlıkları nedir?,sayı,2025,1.837.281.208 bin TL,276,Solo bilanço
+3,QNB Bank'ın konsolide toplam varlıkları 2024'ten 2025'e yüzde kaç arttı?,karşılaştırma,2025,"yaklaşık %22,9 (1.910.723.965 / 1.555.092.527)",444,"2024 değeri 2025 raporunda önceki dönem sütunu, 2024 raporu s.458 ile aynı"
+4,QNB Bank'ın 31 Aralık 2025 itibarıyla konsolide olmayan (Banka) sermaye yeterliliği oranı nedir?,sayı,2025,"%18,17",318,"Solo. Çekirdek sermaye (14,13) ve ana sermaye (16,02) oranlarıyla karıştırılmamalı"
+5,QNB Bank'ın 31 Aralık 2025 itibarıyla konsolide olmayan çekirdek sermaye yeterliliği oranı nedir?,sayı,2025,"%14,13",318,Solo
+6,QNB Bank'ın konsolide olmayan sermaye yeterliliği oranı 2024 sonundan 2025 sonuna nasıl değişti?,karşılaştırma,2025,"%17,35'ten %18,17'ye yükseldi (yaklaşık 0,82 puan)",318,2024 değeri 2025 raporunun önceki dönem sütunu; 2024 raporu s.326 ile eşleşti
+7,QNB Bank'ın 31 Aralık 2025 itibarıyla konsolide olmayan yasal özkaynak tutarı (sermaye yeterliliği hesabındaki toplam özkaynak) nedir?,sayı,2025,216.455.819 bin TL,318,Aynı rakam s.321'de de var. s.317'deki 216.724.478 indirimler öncesi; s.321'deki bilanço özkaynağı 172.875.755 farklı kavram
+8,QNB Bank'ın konsolide olmayan likidite karşılama oranı (TP+YP) 2025 sonu itibarıyla nedir?,sayı,2025,"%131,77",375,"Son üç aylık haftalık ortalama. Sadece YP oranı farklı (305,66)"
+9,QNB Bank'ın konsolide olmayan yabancı para (YP) likidite karşılama oranı 2025 sonu itibarıyla nedir?,sayı,2025,"%305,66",375,Sadece YP sütunu
+10,QNB Bank'ın 31 Aralık 2025 itibarıyla konsolide olmayan toplam net bilanço pozisyonu (döviz) nedir?,sayı,2025,"(190.866.889) bin TL, yani net negatif",367,"Parantez negatif demek. Avro sütunu pozitif (113.658.136), ABD Doları (157.806.642). Net genel pozisyon farklı kavram"
+11,QNB Bank'ın 2026 yılı ilk çeyrek net kârı nedir?,bulunamaz,2025,bulamadım (rapor bunu içermiyor),,Raporda olmaması beklenir; arayarak doğrulanacak
+12,Garanti BBVA'nın 2025 sonu sermaye yeterliliği oranı nedir?,bulunamaz,2025,bulamadım (başka banka),,Raporlarda başka bankanın oranı beklenmez
+13,QNB Bank'ın 31 Aralık 2025 itibarıyla konsolide (Grup) sermaye yeterliliği oranı nedir?,sayı,2025,"%17,21",486,"Konsolide. Solo oran 18,17 farklı"
+14,QNB Bank'ın 31 Aralık 2025 itibarıyla konsolide çekirdek sermaye yeterliliği oranı nedir?,sayı,2025,"%13,35",486,Konsolide
+15,QNB Bank'ın konsolide likidite karşılama oranı (TP+YP) 2025 sonu itibarıyla nedir?,sayı,2025,"%133,41",543,"Konsolide. Solo oran 131,77 farklı"
+16,QNB Bank'ın 31 Aralık 2024 itibarıyla konsolide olmayan sermaye yeterliliği oranı nedir?,sayı,2024,"%17,35",326,2025 raporundaki önceki dönem sütunu (s.318) ile aynı
+17,QNB Bank'ın 31 Aralık 2024 itibarıyla konsolide (Grup) sermaye yeterliliği oranı nedir?,sayı,2024,"%16,65",502,2025 raporundaki önceki dönem sütunu (s.486) ile aynı
+18,QNB Bank'ın 2025 yılı konsolide olmayan net dönem kârı nedir?,sayı,2025,47.814.783 bin TL,280,"Solo gelir tablosu. Grup net kârı 47.814.712 (s.448), çok yakın ama farklı"
+19,QNB Bank'ın 2025 yılı konsolide (Grup) net dönem kârı nedir?,sayı,2025,47.814.712 bin TL,448,Konsolide gelir tablosu
+20,QNB Bank'ın 2025 yılı hisse başına kârı nedir?,sayı,2025,"1,2973",280,"Birim sayfada açık yazmıyor. 2024 değeri raporda tutarsız (s.312: 0,9815; s.453: 1,0798), o yüzden sadece 2025 soruluyor"
+21,QNB Bank'ın konsolide olmayan net dönem kârı 2024'ten 2025'e yüzde kaç arttı?,karşılaştırma,2025,"yaklaşık %32,2 (47.814.783 / 36.174.341)",280,"Hesabı ben yaptım, sen de kontrol et"
+22,Türkiye bankacılık sektörünün toplam mevduat hacmi 2025 yılında yüzde kaç arttı?,sayı,2025,"%44 (sektör, QNB değil)",49,"Sektör verisi, QNB'ye ait değil. Metin iki sütun karışık, sayfada görsel olarak teyit edilmeli"
