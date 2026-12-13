@@ -37,8 +37,8 @@ for sayac in df["sayac"]:
     kac_sayfada.update(sayac.keys())
 
 
-def aday_sayfalar(soru):
-    soru_listesi = kok_listesi(soru)
+def aday_sayfalar(soru, ekstra=""):
+    soru_listesi = kok_listesi(soru + " " + ekstra)
     soru_kokleri = set(soru_listesi)
     soru_ikilileri = set(zip(soru_listesi, soru_listesi[1:]))
     # Soruda tek bir rapor yılı geçiyorsa sadece o raporda ara
@@ -66,8 +66,25 @@ Kurallar:
 6. Kısa cevap ver."""
 
 
+def baslik_ifadeleri(soru):
+    # Claude'a sor: cevap raporda hangi tablo satırı veya başlıkta geçer? (arama için ek ifadeler)
+    istek = (
+        "Bir bankanın Entegre Faaliyet Raporu'nda şu soru soruluyor. "
+        "Cevabın bulunacağı finansal tablo satırlarını veya bölüm başlıklarını, raporda geçtiği biçimde, "
+        "en fazla 4 kısa ifade olarak yaz, her satıra bir ifade. "
+        "Örnekler: 'I. MEVDUAT', 'XVI. ÖZKAYNAKLAR', 'III. NET FAİZ GELİRİ/GİDERİ', 'KAR VEYA ZARAR TABLOSU'. "
+        "Başka açıklama yazma.\n\nSoru: " + soru
+    )
+    try:
+        cevap = client.messages.create(model=MODEL, max_tokens=2000, messages=[{"role": "user", "content": istek}])
+        return "".join(p.text for p in cevap.content if p.type == "text")
+    except Exception:
+        return ""
+
+
 def sor(soru):
-    adaylar = aday_sayfalar(soru)
+    ifadeler = baslik_ifadeleri(soru)
+    adaylar = aday_sayfalar(soru, ifadeler)
     baglam = ""
     for _, r in adaylar.iterrows():
         baglam += f"\n\n[{r['rapor_yili']} raporu, basılı sayfa {r['basili_sayfa']}]\n{r['metin'][:6000]}"

@@ -1,29 +1,31 @@
 id,tur,soru,beklenen,cevap,sayfa_secildi,deger_dogru,kaynak_sayfa_dogru,atifta_deger_var
-1,sayı,QNB Bank'ın 31 Aralık 2025 itibarıyla konsolide olmayan bilançosunda toplam mevduat tutarı nedir?,1.002.506.662 bin TL,"Banka'nın (konsolide olmayan) 31 Aralık 2025 itibarıyla toplam mevduatı **1.002.506.662 bin TL**'dir. Bunun 631.381.561 bin TL'si TP, 371.125.101 bin TL'si YP mevduattır. (2025 raporu, s.277)",True,True,True,True
-2,sayı,QNB Grubunun 2025 yıl sonu konsolide mevduatı ne kadar?,1.000.533.515 bin TL,"QNB Grubunun 2025 yıl sonu konsolide mevduatı **1.000,5 milyar TL**'dir. (2025 raporu, s.83)",False,False,False,False
-3,sayı,QNB Bank'ın gelir tablosuna göre 2025 yılı net faiz geliri nedir?,101.102.549 bin TL,"2025 yılı net faiz geliri **113.295.031 bin TL**'dir. Bu, konsolide (Grup) rakamdır. Konsolide olmayan (Banka) kar veya zarar tablosu verilen sayfalarda yer almadığından Banka rakamını veremiyorum. (2025 raporu, s.448)",False,False,False,False
-4,sayı,QNB Bank'ın 2025 yılı konsolide olmayan net ücret ve komisyon gelirleri ne kadar?,71.469.721 bin TL,"QNB Bank'ın 2025 yılı konsolide olmayan (Banka, solo) net ücret ve komisyon gelirleri **71.469.721 bin TL**'dir (yaklaşık 71.470 milyon TL).
+1,sayı,QNB Bank'ın 31 Aralık 2025 itibarıyla konsolide olmayan bilançosunda toplam mevduat tutarı nedir?,1.002.506.662 bin TL,"QNB Bank'ın 31 Aralık 2025 itibarıyla **konsolide olmayan (Banka)** bilançosunda toplam mevduat **1.002.506.662 bin TL**'dir. Bunun 631.381.561 bin TL'si TP, 371.125.101 bin TL'si YP mevduattır. (2025 raporu, s.277)",True,True,True,True
+2,sayı,QNB Grubunun 2025 yıl sonu konsolide mevduatı ne kadar?,1.000.533.515 bin TL,"QNB Grubunun 2025 yıl sonu konsolide mevduat tutarı için sayfalarda net bir bakiye tablosu yok. ""Mevduata ödenen faizin vade yapısına göre gösterimi"" tablosunun Cari Dönem ""Genel Toplam"" satırında **240.072.654 bin TL** (Türk Parası 237.909.523; Yabancı Para 2.163.131) yer alıyor. Ancak tablonun başlığı faizle ilgili olduğundan, bu rakamın mevduat bakiyesi mi yoksa başka bir kalem mi olduğu sayfadan kesin olarak anlaşılmıyor. Bu rakamı bakiye olarak kullanmadan önce raporun ilgili bölümünden doğrulamanızı öneririm.
 
-(2025 raporu, s.280)",True,True,True,True
+(2025 raporu, s.589)",False,False,False,False
+3,sayı,QNB Bank'ın gelir tablosuna göre 2025 yılı net faiz geliri nedir?,101.102.549 bin TL,"**Konsolide (Grup):** 113.295.031 bin TL (2025 raporu, s.448)
+
+**Konsolide olmayan (Banka):** 101.102.549 bin TL (2025 raporu, s.280)",True,True,True,True
+4,sayı,QNB Bank'ın 2025 yılı konsolide olmayan net ücret ve komisyon gelirleri ne kadar?,71.469.721 bin TL,"QNB Bank'ın 2025 yılı konsolide olmayan (Banka, solo) net ücret ve komisyon geliri **71.469.721 bin TL**'dir (2024: 49.642.031 bin TL). Bu tutar, alınan ücret ve komisyonlar (90.327.302) ile verilen ücret ve komisyonlar (18.857.581) farkıdır. (2025 raporu, s.280; ayrıca s.423)",True,True,True,True
 5,sayı,QNB Bank'ın 2025 yılı özsermaye karlılığı nedir?,"%33,6","2025 yılı özsermaye karlılığı:
 
 - **Konsolide olmayan (Banka):** %33,6
 - **Konsolide (Grup):** %33,5
 
 (2025 raporu, s.56)",True,True,True,True
-6,sayı,QNB Bank'ın konsolide olmayan bilançosundaki toplam özkaynaklar (muhasebe özkaynağı) 31 Aralık 2025'te nedir?,172.875.755 bin TL,"Konsolide olmayan bilançodaki toplam özkaynak (muhasebe özkaynağı), 31 Aralık 2025 itibarıyla **172.875.755 bin TL**'dir. (2025 raporu, s.321)",False,True,False,True
-7,sayı,QNB Bank'ın kaldıraç oranı 2025 sonunda yüzde kaçtır?,"%5,20","QNB Bank'ın 31 Aralık 2025 itibarıyla kaldıraç oranı:
+6,sayı,QNB Bank'ın konsolide olmayan bilançosundaki toplam özkaynaklar (muhasebe özkaynağı) 31 Aralık 2025'te nedir?,172.875.755 bin TL,"Konsolide olmayan (Banka solo) bilançodaki toplam özkaynak, 31 Aralık 2025 itibarıyla **172.875.755 bin TL**'dir (2025 raporu, s.321).
 
-- **Banka (konsolide olmayan, solo):** %5,20 (2025 raporu, s.384)
-- **Grup (konsolide):** %5,11 (2025 raporu, s.552 ve s.553)",True,True,True,True
-8,sayı,QNB Bank'ın 2025 yıl sonunda kaç çalışanı var?,10.413,"QNB Bank'ın 31 Aralık 2025 itibarıyla personel sayısı **10.413 kişi**dir. Bu rakam Banka'ya aittir; sayfada konsolide (Grup) personel sayısı ayrıca verilmemiştir. (2025 raporu, s.54)",False,True,False,True
-9,sayı,QNB Bank'ta kaç şube Sıfır Atık Belgesi almıştır?,345,"2025 yılı sonu itibarıyla **345 şube** Sıfır Atık Belgesi almıştır. (2025 raporu, s.160)
+Sayfa 316'da yer alan 216.455.819 bin TL tutarı, düzenleyici özkaynak (ana sermaye + katkı sermaye) toplamıdır; muhasebe özkaynağı değildir.",False,True,False,True
+7,sayı,QNB Bank'ın kaldıraç oranı 2025 sonunda yüzde kaçtır?,"%5,20","**Konsolide (Grup):** %5,11 (31 Aralık 2024: %5,07) (2025 raporu, s.552)
 
-Bu bir şube sayısıdır, finansal rakam olmadığı için konsolide/solo ayrımı gerekmez.",True,True,True,True
-10,nüans,QNB Bank'ın 2025 yılı için hisse başına temettü tutarı nedir?,Henüz belirlenmedi: kâr dağıtım kararı 26 Mart 2026 Genel Kurulu'nda verilecek; tabloda hisse başına temettü '-',"QNB Bank'ın 2025 yılı için hisse başına temettü tutarı raporda yer almıyor. Hem konsolide hem konsolide olmayan kar dağıtım tablolarında hisse başına temettü alanı ""-"" olarak görünüyor. 2025 yılı kâr dağıtımına ilişkin karar Genel Kurul'da verilecektir, bu nedenle henüz bir temettü tutarı belirlenmemiştir.
+**Konsolide olmayan (Banka, solo):** %5,20 (31 Aralık 2024: %5,17) (2025 raporu, s.384)",True,True,True,True
+8,sayı,QNB Bank'ın 2025 yıl sonunda kaç çalışanı var?,10.413,"QNB Bank A.Ş.'nin 2025 yıl sonu toplam çalışan sayısı **10.413** kişidir (6.136 kadın, 4.277 erkek). Bu rakam Banka'ya (konsolide olmayan) aittir. Sayfalarda konsolide (Grup) çalışan sayısı yer almamaktadır. (2025 raporu, s.607)",True,True,False,True
+9,sayı,QNB Bank'ta kaç şube Sıfır Atık Belgesi almıştır?,345,"2025 yılı sonu itibarıyla **345 şube** Sıfır Atık Belgesi almıştır. Bu, 2025'te 50 şube daha belgelendirilerek ulaşılan toplam sayıdır. (2025 raporu, s.160)
 
-- Konsolide: (2025 raporu, s.453)
-- Konsolide olmayan (Banka): (2025 raporu, s.285)",True,,True,
+Karşılaştırma için, 2024 yılı sonunda toplam 295 şube Sıfır Atık Belgesi almıştı. (2024 raporu, s.157)",True,True,True,True
+10,nüans,QNB Bank'ın 2025 yılı için hisse başına temettü tutarı nedir?,Henüz belirlenmedi: kâr dağıtım kararı 26 Mart 2026 Genel Kurulu'nda verilecek; tabloda hisse başına temettü '-',"QNB Bank'ın 2025 yılı için hisse başına temettü tutarı verilen sayfalarda yer almıyor. Kar dağıtım tablolarında hisse başına temettü (""4.1 Hisse senedi sahiplerine"") 2025 için ""-"" olarak görünüyor. Rapor tarihi itibarıyla kar dağıtımına ilişkin genel kurul kararı da alınmamış. 2025 kârının dağıtımına ilişkin karar Genel Kurul'da verilecek. (2025 raporu, s.285; s.424)
+
+Konsolide ve konsolide olmayan rakamlarda bu konuda fark yok. Tablodaki 1,2973 rakamı hisse başına kardır, temettü değildir. (2025 raporu, s.280; s.312)",True,,True,
 11,bulunamaz,QNB Bank'ın 30 Haziran 2026 itibarıyla konsolide toplam varlıkları nedir?,bulamadım (rapor bu tarihi içermiyor),Bulamadım.,,True,,
 12,bulunamaz,Ziraat Bankası'nın 2025 sonu toplam varlıkları nedir?,bulamadım (başka banka),Bulamadım.,,True,,
-13,sayı,QNB Bank'ın 31 Aralık 2023 itibarıyla konsolide olmayan toplam varlıkları nedir?,987.816.567 bin TL,"QNB Bank'ın 31 Aralık 2023 itibarıyla konsolide olmayan toplam varlıkları **987.816.567 bin TL**'dir. (2024 raporu, s.321; ayrıca s.379'daki önceki dönem toplamı da aynıdır.)",False,True,False,True
+13,sayı,QNB Bank'ın 31 Aralık 2023 itibarıyla konsolide olmayan toplam varlıkları nedir?,987.816.567 bin TL,"QNB Bank'ın 31 Aralık 2023 itibarıyla **konsolide olmayan** toplam varlıkları **987.816.567 bin TL**'dir (TP: 635.355.732 bin TL, YP: 352.460.835 bin TL). (2024 raporu, s.284)",True,True,True,True
